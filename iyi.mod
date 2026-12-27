@@ -1,1 +1,1 @@
-module github.com/tuntii/kilim
+module github.com/good-runner-ci/kilim
